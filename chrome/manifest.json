@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Background Ads",
+  "version": "1.0.0",
+  "description": "Keeps Netflix ads playing when you switch tabs.",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["*://*.netflix.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Toggle Netflix Background Ads" }
+}
